@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quiz Page</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f0f2f5;
+        }
+
+        .container{
+            width: 700px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        .question{
+            margin-bottom: 30px;
+        }
+
+        button{
+            padding: 12px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Online Quiz</h2>
+
+    <form method="POST">
+
+        {% for q in questions %}
+
+        <div class="question">
+
+            <h3>{{ q[1] }}</h3>
+
+            <input type="radio" name="{{ q[0] }}" value="{{ q[2] }}"> {{ q[2] }} <br><br>
+
+            <input type="radio" name="{{ q[0] }}" value="{{ q[3] }}"> {{ q[3] }} <br><br>
+
+            <input type="radio" name="{{ q[0] }}" value="{{ q[4] }}"> {{ q[4] }} <br><br>
+
+            <input type="radio" name="{{ q[0] }}" value="{{ q[5] }}"> {{ q[5] }} <br><br>
+
+        </div>
+
+        {% endfor %}
+
+        <button type="submit">Submit Quiz</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add Question</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f0f2f5;
+        }
+
+        .container{
+            width: 500px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        input{
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Add Quiz Question</h2>
+
+    <form method="POST">
+
+        <input type="text" name="question" placeholder="Question" required>
+
+        <input type="text" name="option1" placeholder="Option 1" required>
+
+        <input type="text" name="option2" placeholder="Option 2" required>
+
+        <input type="text" name="option3" placeholder="Option 3" required>
+
+        <input type="text" name="option4" placeholder="Option 4" required>
+
+        <input type="text" name="correct_answer" placeholder="Correct Answer" required>
+
+        <button type="submit">Add Question</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
